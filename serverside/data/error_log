@@ -1,0 +1,8 @@
+[26-Apr-2026 01:02:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/datasoft/ruzain.com/includes/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/datasoft/ruzain.com/serverside/data/check_server.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/datasoft/ruzain.com/serverside/data/check_server.php on line 6
+[26-Apr-2026 01:02:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/datasoft/ruzain.com/includes/functions.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/datasoft/ruzain.com/serverside/data/get_notification.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/datasoft/ruzain.com/serverside/data/get_notification.php on line 4

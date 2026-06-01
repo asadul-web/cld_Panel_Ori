@@ -1,0 +1,15 @@
+# API directory - allow PHP execution, deny directory listing
+Options -Indexes
+
+# Block direct access to non-PHP files
+<FilesMatch "^(?!.*\.php$)">
+    Require all denied
+</FilesMatch>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header unset X-Powered-By
+</IfModule>

@@ -1,0 +1,2 @@
+# Deny all direct web access to Composer vendor packages
+Require all denied

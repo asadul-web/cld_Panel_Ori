@@ -1,0 +1,13 @@
+# Agent directory - allow PHP, block shell scripts and directory listing
+Options -Indexes
+
+# Block shell scripts and sensitive file types
+<FilesMatch "\.(sh|bash|py|pl|rb|ini|log|sql|bak|env)$">
+    Require all denied
+</FilesMatch>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header unset X-Powered-By
+</IfModule>

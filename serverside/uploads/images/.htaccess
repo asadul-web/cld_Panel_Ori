@@ -1,0 +1,11 @@
+# Allow image files to be served publicly
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|ico)$">
+    Require all granted
+</FilesMatch>
+
+# Block everything else
+<FilesMatch "^(?!.*\.(jpg|jpeg|png|gif|webp|svg|ico)$)">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes

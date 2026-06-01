@@ -1,0 +1,14 @@
+# Static file optimization
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>
+
+# Disable PHP execution in static directories
+<FilesMatch "\.php$">
+    Require all denied
+</FilesMatch>

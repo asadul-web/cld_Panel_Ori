@@ -1,0 +1,6 @@
+[15-May-2026 05:00:02 Asia/Riyadh] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/asalo/public_html/includes/cronjob/mysql.class.php on line 509
+[15-May-2026 05:00:02 Asia/Riyadh] PHP Warning:  Undefined variable $ub in /home/asalo/public_html/includes/cronjob/mysql.class.php on line 558
+[15-May-2026 05:00:02 Asia/Riyadh] PHP Warning:  Undefined variable $ub in /home/asalo/public_html/includes/cronjob/mysql.class.php on line 570
+[15-May-2026 05:00:02 Asia/Riyadh] PHP Warning:  Undefined array key 1 in /home/asalo/public_html/includes/cronjob/mysql.class.php on line 574
+[15-May-2026 05:00:02 Asia/Riyadh] PHP Warning:  Undefined array key "HTTP_HOST" in /home/asalo/public_html/includes/cronjob/mysql.class.php on line 348
+[15-May-2026 05:00:02 Asia/Riyadh] PHP Warning:  Undefined array key "HTTP_HOST" in /home/asalo/public_html/includes/cronjob/mysql.class.php on line 348

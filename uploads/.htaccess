@@ -1,0 +1,12 @@
+# Block PHP execution in uploads directory - prevent malicious script execution
+<FilesMatch "\.(php|php3|php4|php5|php7|php8|phtml|phar|pl|py|cgi|sh|bash)$">
+    Require all denied
+</FilesMatch>
+
+# Block directory listing
+Options -Indexes
+
+# Only allow safe file types
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|ico|pdf|json|txt|apk|ipa)$">
+    Require all granted
+</FilesMatch>

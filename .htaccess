@@ -1,0 +1,30 @@
+Options +FollowSymlinks -Indexes
+RewriteEngine on
+
+# Pass Authorization header through (required for API Bearer tokens)
+RewriteRule .? - [E=Authorization:%{HTTP:Authorization}]
+
+# Block sensitive file types
+<FilesMatch "\.(tpl|sh|bash|zsh|py|pl|rb|ini|log|sql|bak|backup|old|orig|dist|lock|env|htpasswd|gitignore|swp)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Block sensitive directories
+RewriteRule ^(includes|templates|templates_c|cache|logs|vendor)/ - [F,L]
+
+# Allow existing files to pass through directly (API, assets, etc.)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Panel URL routing: /page-name -> index.php?p=page-name
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/.]+)(/?)$ index.php?p=$1 [L,QSA]
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the "ea-php82" package as the default "PHP" programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

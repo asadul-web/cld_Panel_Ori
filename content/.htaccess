@@ -1,0 +1,8 @@
+# Block directory listing
+Options -Indexes
+
+# Allow .php files (needed for AJAX calls from the panel JS)
+# Deny everything else
+<FilesMatch "^(?!.*\.php$)">
+    Require all denied
+</FilesMatch>
